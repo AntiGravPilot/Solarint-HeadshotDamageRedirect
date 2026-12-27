@@ -1,9 +1,10 @@
 ﻿using BepInEx;
+using BepInEx.Unity.IL2CPP;
 using BepInEx.Logging;
 using EFT;
 using EFT.Ballistics;
 using EFT.Communications;
-using SPT.Reflection.Patching;
+using SPTushonka.Reflection.Patching;
 using System;
 using System.Collections.Generic;
 using System.Reflection;
@@ -13,14 +14,14 @@ using UnityEngine;
 
 namespace HeadshotDamageRedirect
 {
-    [BepInPlugin("com.AntiGravPilot.dmgRedirect", "Headshot Damage Redirection", "1.8.0")]
-    public class Plugin : BaseUnityPlugin
+    [BepInPlugin("com.AntiGravPilot.dmgRedirect", "Headshot Damage Redirection", "1.10.0")]
+    public class Plugin : BasePlugin
     {
         public static ManualLogSource LogSource;
 
-        private void Awake()
+        public override void Load()
         {
-            LogSource = Logger;
+            LogSource = Log;
             LogSource.LogInfo("Headshot Damage Redirect plugin loaded!");
 
             Settings.Init(Config);

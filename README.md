@@ -1,4 +1,4 @@
-**A New Scav Touches the Tushonka**: *Credit to Solarint for the original mod, Somtam for enhancements, and Perfk_ for prior upgrades. This patch updates the mod to SPT 4.1.3!*
+**A New Scav Touches the Tushonka**: *Credit to Solarint for the original mod, Somtam for enhancements, and Perfk_ for prior upgrades. This patch updates the mod to SPT 5.0.0!*
 
 # Headshot Damage Redirect
 
@@ -43,7 +43,7 @@ Config file: `BepInEx/config/com.AntiGravPilot.dmgRedirect.cfg`
 
 ## Compatibility
 
-- SPT 4.1.3
+- SPT 5.0.0
 - FIKA
 
 ## Credits
@@ -51,7 +51,7 @@ Config file: `BepInEx/config/com.AntiGravPilot.dmgRedirect.cfg`
 - **Original**: [Solarint](https://github.com/Solarint/Solarint-HeadshotDamageRedirect)
 - **Updated by**: [Somtam](https://github.com/gitTerebi/Solarint-HeadshotDamageRedirect)
 - **Updated for 4.0.7**: [Perfk](https://github.com/perfk/Solarint-HeadshotDamageRedirect)
-- **Updated for 4.1.3**: [AntiGravPilot](https://github.com/AntiGravPilot/Solarint-HeadshotDamageRedirect) (You are here!)
+- **Updated for 4.1.3 - 5.0.0**: [AntiGravPilot](https://github.com/AntiGravPilot/Solarint-HeadshotDamageRedirect) (You are here!)
 
 ## License
 
